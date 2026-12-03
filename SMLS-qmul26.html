@@ -28,6 +28,19 @@
     footer li{margin-bottom:4px}
     footer a{color:var(--accent);text-decoration:none}
     footer a:hover{text-decoration:underline}
+    /* Abstract styling */
+    td details p {
+      font-size: 0.9em;
+      color: #666;
+      line-height: 1.6;
+      margin: 0.75em 0;
+    }
+
+    td details summary {
+      font-size: 0.85em;
+      color: #777;
+      cursor: pointer;
+    }
   </style>
 </head>
 <body>
@@ -71,13 +84,53 @@
           <tr><th>Time</th><th></th><th></th></tr>
         </thead>
         <tbody>
-          <tr><tr><td>13:00 — 14:00</td><td>Amir Tabatabai, University of Groningen</td><td>Recent Progress in the Proof Complexity of Linear Logics</td></tr>
-              <tr><td>14:00 — 14:30</td><td>Swapnil Ghosh, University of Bath</td><td>Contraction Free Arithmetic</td></tr>
-              <tr><td>14:30 — 15:00</td><td>Edmund Robinson, Queen Mary University</td><td>Cut and continuations in propositional logic</td></tr>
-              <tr><td>15:00 — 15:30</td><td>Coffee Break</td><td></td></tr>
-              <tr><td>15:30 — 16:00</td><td>Nox Cowie, University of Sussex</td><td>Learning Logics for Neuro-Symbolic Boolean Games</td></tr>
-              <tr><td>16:00 — 16:30</td><td>Mavis Otrubová, Charles University, Prague</td><td>TBA</td></tr>
-              <tr><td>16:30 — 17:00</td><td>Dimitrios Tsintsilidas, University of Warwick</td><td>Metamathematics of Computational Complexity</td></tr>
+          <tr>
+            <tr><td>13:00 — 14:00</td>
+                  <td>Amir Tabatabai, University of Groningen</td>
+                  <td>Recent Progress in the Proof Complexity of Linear Logics</td>
+                </tr>
+            <tr><td colspan="3"><details>
+                    <summary>Abstract</summary>
+                    <p>
+                      Proof complexity is a branch of proof theory that studies the length of proofs in different proof systems for a given logic. In this talk, we present an overview of recent developments in the proof complexity of substructural and linear logics, focusing on how structural rules influence proof length. We discuss several recent hardness results and proof-length separations, including exponential lower bounds for !-free formulas in the sequent calculus for Affine Linear Logic, as well as exponential separations between various linear sequent calculi and their cut-free counterparts.
+                    </p>
+                    </details></td></tr>
+            <tr><td>14:00 — 14:30</td>
+              <td>Swapnil Ghosh, University of Bath</td><td>Contraction Free Arithmetic</td></tr>
+            <tr><td colspan="3"><details>
+                    <summary>Abstract</summary>
+                    <p>
+                      We introduce an arithmetical theory based on a logic without the structural rule of contraction, offering a natural framework to study the impact of removing contraction from arithmetic. The core of this work is a study of the theory's deductive strength via a classification of its provably recursive functions, which turn out to be precisely the primitive recursive functions. We also establish constructive properties such as the numerical existence and disjunction property for this arithmetic. This talk is based on joint work with Lev Beklemishev and Daniyar Shamkanov.  
+                    </p>
+                    </details></td></tr>
+            <tr><td>14:30 — 15:00</td>
+              <td>Edmund Robinson, Queen Mary University</td><td>Cut and continuations in propositional logic</td></tr>
+            <tr><td colspan="3"><details>
+                    <summary>Abstract</summary>
+                    <p>
+                      In this talk I will endeavour to explain how Cut, and the computational idea of a continuation are linked to the problem of finding a complete semantics for intutionistic propositional logic in the setting of proof-theoretic semantics, and how a close reading of standard intuitionistic proof rules reveals that they have always been there shaping our thoughts. 
+                   </p>
+                    </details></td></tr>
+            <tr><td>15:00 — 15:30</td>
+              <td>Coffee Break</td><td></td></tr>
+          <tr><td>15:30 — 16:00</td>
+            <td>Nox Cowie, University of Sussex</td><td>Learning Logics for Neuro-Symbolic Boolean Games</td></tr>
+          <tr><td colspan="3"><details>
+                    <summary>Abstract</summary>
+                    <p>
+                      Neuro-symbolic AI systems combine neural and symbolic approaches within a single framework with a view towards utilising their complementary strengths. In "Semantic foundations of neuro-symbolic multi-agent systems," Gutierrez (2026) created one of the first formal models for neuro-symbolic multi-agent systems in the form of Neuro-Symbolic Boolean Games (NSBGs). We formulate Basic Learning Logic (BLL) for reasoning about learning as the acquisition of new agent-relative beliefs, informed by trained neural mechanisms, that persist under the stability of agent strategies. This is extended to Coalition Learning Logic (CLL) and its restriction CLL* by adding coalition operators, facilitating a succinct definition of learning with respect to coalition-relative stable states that are independently enforceable. We characterise the cost of verifying what agents can learn and whether they can learn it and prove that model checking with respect to full state models is PP-complete for all logics, while for succinct model representations, model checking for BLL and CLL* is in PSPACE and it is PSPACE-complete for CLL.
+                    </p>
+                    </details></td></tr>
+          <tr><td>16:00 — 16:30</td>
+            <td>Mavis Otrubová, Charles University, Prague</td><td>TBA</td></tr>
+          <tr><td>16:30 — 17:00</td>
+            <td>Dimitrios Tsintsilidas, University of Warwick</td><td>Metamathematics of Computational Complexity</td></tr>
+          <tr><td colspan="3"><details>
+                    <summary>Abstract</summary>
+                    <p>
+                      While Computational Complexity Theory studies the difficulty of solving computational problems by organising them in different classes, the Metamathematics of Computational Complexity, studies the difficulty of proving results about these complexity classes. Previous barrier results have demonstrated the difficulty of separating these classes, but they tend to be ad-hoc and lack a robust framework for proofs. To address this, recent work has studied provability through mathematical logic, allowing for a deeper look at Complexity Theory by considering not just computational resources, but the feasibility of proving their existence and correctness. The main goal is to find a logical theory that formalizes most known results in Algorithms and Complexity, and to determine whether major open problems in the field are provable within this framework. In this talk, we will introduce Bounded Arithmetic, the primary framework used in this area, and present some recent results working towards this goal.
+                    </p>
+                  </details></td></tr>
         </tbody>
       </table>
     </section>
